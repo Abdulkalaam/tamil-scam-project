@@ -1,0 +1,695 @@
+[
+  {
+    "id": "scam_en_001",
+    "text": "URGENT: Your SBI YONO account has been temporarily suspended due to incomplete KYC. Update your PAN immediately at http://sbi-kyc-update.xyz/verify or account will be blocked within 24 hours.",
+    "label": "scam",
+    "category": "KYC / Account Suspension",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_002",
+    "text": "Dear HDFC Customer, your NetBanking will be deactivated today! Complete e-KYC verification now: https://bit.ly/hdfc-kyc-99. Failure to verify will freeze your balance.",
+    "label": "scam",
+    "category": "KYC / Account Suspension",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_003",
+    "text": "ICICI Alert: Suspicious login detected on your debit card. Click http://icici-secure-login.top/auth and enter your ATM PIN and CVV to cancel transaction.",
+    "label": "scam",
+    "category": "OTP / Credential Phishing",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_004",
+    "text": "TNEB Notice: Your electricity power will be disconnected tonight at 9:30 PM because previous month bill was not updated. Immediately call officer 9840112233 or pay via https://tinyurl.com/tneb-quickpay",
+    "label": "scam",
+    "category": "Utility / Govt Impersonation",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_005",
+    "text": "Congratulations! Your mobile number won Rs. 25,00,000 in SBI Mega Lucky Draw 2026. Pay Rs. 2,500 processing fee to claim prize. Contact WhatsApp 9123456780 or visit http://win-prize-in.click",
+    "label": "scam",
+    "category": "Lottery / Prize Scam",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_006",
+    "text": "You have received Rs. 4,999 cashback on Google Pay! Accept the UPI collect request and enter your UPI PIN to receive money into your bank account immediately.",
+    "label": "scam",
+    "category": "UPI / Payment Fraud",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_007",
+    "text": "Instant Personal Loan Rs. 5,00,000 APPROVED without CIBIL check! 0% interest for 6 months. Pay Rs. 999 registration charge to loanverify@ybl now: https://rb.gy/fastloan",
+    "label": "scam",
+    "category": "Fake Loan / Credit Offer",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_008",
+    "text": "Your Axis Bank credit card reward points worth Rs. 8,450 are expiring tonight! Redeem now at http://axis-rewards-claim.tk before midnight.",
+    "label": "scam",
+    "category": "UPI / Payment Fraud",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_009",
+    "text": "Work From Home Part-Time Job! Earn Rs. 3,500 to Rs. 8,000 daily by liking YouTube videos and rating hotels. Join Telegram t.me/easy_task_income_in immediately.",
+    "label": "scam",
+    "category": "Job / Task Scam",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_010",
+    "text": "Dear User, download AnyDesk QuickSupport app and share the 9-digit code with our bank executive to complete your refund of Rs. 12,400.",
+    "label": "scam",
+    "category": "OTP / Credential Phishing",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_011",
+    "text": "Indian Bank Alert: Your Aadhaar seeding is pending. Submit Aadhaar, PAN and OTP at http://indbank-kyc.info/pan within 2 hours to avoid penalty of Rs. 5,000.",
+    "label": "scam",
+    "category": "KYC / Account Suspension",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_012",
+    "text": "Parivahan e-Challan Notice: Vehicle fine Rs. 2,000 is pending. Avoid court warrant by paying immediately at http://echallan-pay-gov.xyz/fine",
+    "label": "scam",
+    "category": "Utility / Govt Impersonation",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_013",
+    "text": "Your Paytm Wallet KYC has expired. Share the 6-digit OTP sent to your mobile with our support team on 8901234567 to reactivate wallet.",
+    "label": "scam",
+    "category": "OTP / Credential Phishing",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_014",
+    "text": "PhonePe Refund Alert: Your failed transaction of Rs. 3,200 is ready for refund. Open link http://phonepe-refund.shop/claim and approve collect request with MPIN.",
+    "label": "scam",
+    "category": "UPI / Payment Fraud",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_015",
+    "text": "Canara Bank Credit Card Limit Increased to Rs. 3,00,000! Activate your free upgrade now by verifying card number, expiry and OTP at https://bit.ly/canara-limit",
+    "label": "scam",
+    "category": "Fake Loan / Credit Offer",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_016",
+    "text": "Income Tax Refund of Rs. 18,750 has been approved. Click http://itax-refund-in.top/claim and submit your bank account details and netbanking password.",
+    "label": "scam",
+    "category": "Utility / Govt Impersonation",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_017",
+    "text": "Amazon Great Indian Festival Lucky Winner! You won an iPhone 16 Pro and Rs. 1,00,000 cash. Pay Rs. 1,499 GST charge to claim@okicici to unlock delivery.",
+    "label": "scam",
+    "category": "Lottery / Prize Scam",
+    "language": "English"
+  },
+  {
+    "id": "scam_en_018",
+    "text": "URGENT HR Hiring: Earn Rs. 5,000/day working 30 mins on your phone! No experience needed. Send Rs. 500 security deposit to start tasks today.",
+    "label": "scam",
+    "category": "Job / Task Scam",
+    "language": "English"
+  },
+  {
+    "id": "scam_ta_001",
+    "text": "அவசர அறிவிப்பு: உங்கள் SBI வங்கி கணக்கு KYC முடிக்காததால் இன்று இரவு முடக்கப்படும். உடனடியாக http://sbi-kyc-tn.xyz என்ற லிங்கில் PAN எண்ணை புதுப்பிக்கவும்.",
+    "label": "scam",
+    "category": "KYC / Account Suspension",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_002",
+    "text": "TNEB மின்சார வாரியம்: கடந்த மாத மின் கட்டணம் செலுத்தப்படாததால் இன்று இரவு 9 மணிக்கு மின் இணைப்பு துண்டிக்கப்படும். உடனே 9876543210 எண்ணை அழைக்கவும் அல்லது https://bit.ly/tneb-pay-tn மூலம் செலுத்தவும்.",
+    "label": "scam",
+    "category": "Utility / Govt Impersonation",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_003",
+    "text": "வாழ்த்துக்கள்! உங்கள் மொபைல் எண் தீபாவளி மெகா குலுக்கலில் ரூ.15,00,000 பரிசு வென்றுள்ளது. பரிசை பெற ரூ.2,000 கட்டணத்தை winner@ybl என்ற UPI ஐடிக்கு உடனடியாக அனுப்பவும்.",
+    "label": "scam",
+    "category": "Lottery / Prize Scam",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_004",
+    "text": "உங்கள் வங்கி கணக்கில் ரூ.4,500 கேஷ்பேக் வரவு வைக்க தயாராக உள்ளது. Google Pay கோரிக்கையை ஏற்று உங்கள் UPI பின் (PIN) எண்ணை உள்ளிட்டு பணத்தை பெறவும்.",
+    "label": "scam",
+    "category": "UPI / Payment Fraud",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_005",
+    "text": "உடனடி தனிநபர் கடன் ரூ.3,00,000 CIBIL இல்லாமல் அங்கீகரிக்கப்பட்டது! கடன் தொகை பெற http://fastloan-tamil.top லிங்கை கிளிக் செய்து ரூ.999 பதிவு கட்டணம் செலுத்தவும்.",
+    "label": "scam",
+    "category": "Fake Loan / Credit Offer",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_006",
+    "text": "அன்புள்ள வாடிக்கையாளரே, உங்கள் இந்தியன் வங்கி டெபிட் கார்டு தற்காலிகமாக நிறுத்தப்பட்டுள்ளது. மீண்டும் இயக்க உங்கள் 6 இலக்க OTP எண்ணை எங்கள் அதிகாரிக்கு பகிரவும்.",
+    "label": "scam",
+    "category": "OTP / Credential Phishing",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_007",
+    "text": "கலைஞர் மகளிர் உரிமைத் தொகை ரூ.1,000 பெற உங்கள் ஆதார் மற்றும் வங்கி கணக்கு விவரங்களை http://tn-scheme-verify.click என்ற இணையதளத்தில் உடனடியாக பதிவு செய்யவும்.",
+    "label": "scam",
+    "category": "Utility / Govt Impersonation",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_008",
+    "text": "வீட்டில் இருந்தே பகுதி நேர வேலை! தினமும் ரூ.3,000 முதல் ரூ.7,000 வரை சம்பாதிக்கலாம். உடனே Telegram குழுவில் இணையவும்: http://tinyurl.com/tamil-job-earn",
+    "label": "scam",
+    "category": "Job / Task Scam",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_009",
+    "text": "எச்சரிக்கை: உங்கள் PhonePe கணக்கு 24 மணி நேரத்தில் தடை செய்யப்படும். பாதுகாக்க http://phonepe-kyc.tk சென்று உங்கள் OTP மற்றும் ATM பின் எண்ணை பதிவு செய்யவும்.",
+    "label": "scam",
+    "category": "OTP / Credential Phishing",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_010",
+    "text": "உங்கள் HDFC கிரெடிட் கார்டு ரிவார்ட் பாயிண்ட்கள் ரூ.9,200 இன்று இரவு காலாவதியாகிறது! பணமாக மாற்ற https://rb.gy/hdfc-pts-ta லிங்கை உடனே கிளிக் செய்யவும்.",
+    "label": "scam",
+    "category": "UPI / Payment Fraud",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_011",
+    "text": "பணம் திரும்பப் பெற AnyDesk செயலியை பதிவிறக்கம் செய்து 9 இலக்க குறியீட்டை எங்கள் வங்கி பிரதிநிதியிடம் உடனடியாக தெரிவிக்கவும்.",
+    "label": "scam",
+    "category": "OTP / Credential Phishing",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_012",
+    "text": "உங்கள் ரேஷன் கார்டு மற்றும் ஆதார் இணைப்பு செய்யப்படவில்லை. அபராதம் தவிர்க்க http://ration-kyc-update.xyz லிங்கில் 1 மணி நேரத்திற்குள் விவரங்களை சமர்ப்பிக்கவும்.",
+    "label": "scam",
+    "category": "Utility / Govt Impersonation",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_013",
+    "text": "அமேசான் பரிசு அறிவிப்பு: நீங்கள் ரூ.1,00,000 வென்றுள்ளீர்கள்! பரிசு தொகை உங்கள் வங்கி கணக்கில் சேர ரூ.1,200 வரி கட்டணத்தை payprize@okaxis க்கு அனுப்பவும்.",
+    "label": "scam",
+    "category": "Lottery / Prize Scam",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_014",
+    "text": "ICICI வங்கி எச்சரிக்கை: உங்கள் கணக்கில் ரூ.49,999 சந்தேகத்திற்கிடமான பரிவர்த்தனை நடந்துள்ளது. ரத்து செய்ய http://icici-cancel.shop சென்று OTP உள்ளிடவும்.",
+    "label": "scam",
+    "category": "OTP / Credential Phishing",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_015",
+    "text": "குறைந்த வட்டியில் உடனடி தொழில் கடன் ரூ.10 லட்சம்! ஆவணங்கள் தேவையில்லை. செயலாக்க கட்டணம் ரூ.1,500 செலுத்தி இன்று பணம் பெறுங்கள்: https://bit.ly/tn-loan-now",
+    "label": "scam",
+    "category": "Fake Loan / Credit Offer",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_016",
+    "text": "PM கிசான் திட்டத்தின் கீழ் ரூ.6,000 பெற http://pmkisan-tn.top லிங்கில் உங்கள் வங்கி பாஸ்புக் மற்றும் ஓடிபி எண்ணை உடனே உள்ளிடவும்.",
+    "label": "scam",
+    "category": "Utility / Govt Impersonation",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_017",
+    "text": "உங்கள் Paytm KYC காலாவதியாகிவிட்டது. கணக்கு முடங்காமல் இருக்க 9001122334 எண்ணுக்கு கால் செய்து ஓடிபி எண்ணை உடனடியாக சொல்லவும்.",
+    "label": "scam",
+    "category": "KYC / Account Suspension",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_ta_018",
+    "text": "கனரா வங்கி வாடிக்கையாளரே, உங்கள் நெட்பேங்கிங் பாஸ்வேர்டு மாற்றப்பட வேண்டும். உடனே http://canara-net-verify.xyz லிங்கில் லாகின் செய்யவும்.",
+    "label": "scam",
+    "category": "KYC / Account Suspension",
+    "language": "Tamil"
+  },
+  {
+    "id": "scam_tg_001",
+    "text": "URGENT: Ungal SBI account KYC update pannala na innaiku night block aagum. Udane http://sbi-kyc-verify.xyz link click panni PAN card details update pannunga.",
+    "label": "scam",
+    "category": "KYC / Account Suspension",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_002",
+    "text": "TNEB Alert: Pona maasam EB bill pay pannathala innaiku night 9 PM ku current cut aagum. Udane 9840998877 ku call pannunga illa https://bit.ly/eb-pay-now la kattunga.",
+    "label": "scam",
+    "category": "Utility / Govt Impersonation",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_003",
+    "text": "Sir unga GPay cashback Rs. 2,500 ready ah iruku. Naan anuppura UPI request accept panni unga UPI PIN podunga, panam udane account ku varum.",
+    "label": "scam",
+    "category": "UPI / Payment Fraud",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_004",
+    "text": "Congratulations! Unga number ku Rs. 10 Lakhs lottery parisu kidaichiruku! Prize claim panna Rs. 1,500 processing fee winner@ybl ku anuppunga.",
+    "label": "scam",
+    "category": "Lottery / Prize Scam",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_005",
+    "text": "Bank customer care la irunthu pesurom: unga debit card block aagama irukka ippo varra 6 digit OTP ah udane sollunga illa SMS anuppunga.",
+    "label": "scam",
+    "category": "OTP / Credential Phishing",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_006",
+    "text": "Instant Loan Rs. 2,00,000 CIBIL score illama udane approve aagum! Processing charge Rs. 750 mattum pay pannunga: http://tn-fast-loan.top/apply",
+    "label": "scam",
+    "category": "Fake Loan / Credit Offer",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_007",
+    "text": "Part-time job offer! Daily Rs. 4,000 veetla irunthe earn pannalam, YouTube video like panna podhum. Join now: https://tinyurl.com/tn-task-job",
+    "label": "scam",
+    "category": "Job / Task Scam",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_008",
+    "text": "Unga HDFC credit card points Rs. 6,800 innaiku night expire aaguthu! Cash ah matha udane http://hdfc-points-tn.click link open panni card details enter pannunga.",
+    "label": "scam",
+    "category": "UPI / Payment Fraud",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_009",
+    "text": "Indian Bank Alert: Unga account suspend aaga poguthu! Kadaisi vaippu - 2 mani nerathukulla http://indbank-update.tk la Aadhaar & OTP verify pannunga.",
+    "label": "scam",
+    "category": "KYC / Account Suspension",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_010",
+    "text": "Refund panam Rs. 5,000 thirumba kidaika Play Store la AnyDesk app install panni 9 number code ah enga executive kitta udane sollunga.",
+    "label": "scam",
+    "category": "OTP / Credential Phishing",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_011",
+    "text": "Unga Paytm wallet suspend aayiduchu. Reactivate panna intha link https://rb.gy/paytm-kyc-tn open panni ATM PIN and OTP podunga.",
+    "label": "scam",
+    "category": "OTP / Credential Phishing",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_012",
+    "text": "Govt Urimai Thogai Rs. 1,000 list la unga peru iruku. Bank passbook photo matrum OTP anuppa http://tn-urimai-apply.xyz click pannunga.",
+    "label": "scam",
+    "category": "Utility / Govt Impersonation",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_013",
+    "text": "PhonePe la ungaluku Rs. 3,000 reward vandhiruku! Claim panna collect request approve panni PIN number enter pannunga ippo.",
+    "label": "scam",
+    "category": "UPI / Payment Fraud",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_014",
+    "text": "Traffic fine Rs. 1,500 pending la iruku, court notice varama irukka udane http://tn-challan-pay.shop link la pay pannunga.",
+    "label": "scam",
+    "category": "Utility / Govt Impersonation",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_015",
+    "text": "ICICI YONO / NetBanking password expire aaguthu! Account freeze aagama irukka udane login pannunga: http://icici-verify-tn.info",
+    "label": "scam",
+    "category": "KYC / Account Suspension",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_016",
+    "text": "Diwali Bumper Offer! Unga Jio number ku 50 Lakh prize win aagiruku. Tax Rs. 3,000 pay panna call 9811223344 or transfer to jioprize@okaxis.",
+    "label": "scam",
+    "category": "Lottery / Prize Scam",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_017",
+    "text": "Zero interest loan Rs. 4 Lakhs ready! Aadhar PAN mattum podhum. Advance Rs. 1,200 fee gpay pannunga 9789012345 ku udane.",
+    "label": "scam",
+    "category": "Fake Loan / Credit Offer",
+    "language": "Tanglish"
+  },
+  {
+    "id": "scam_tg_018",
+    "text": "Telegram task job: daily 30 mins work pannina Rs. 5,000 kidaikum. Join aaga Rs. 500 deposit pannunga http://task-earn-tn.click",
+    "label": "scam",
+    "category": "Job / Task Scam",
+    "language": "Tanglish"
+  },
+  {
+    "id": "safe_en_001",
+    "text": "Dear Customer, Rs. 1,250.00 is debited from your SBI A/c XX4321 on 14-12-26 towards UPI/434912345678. Avl Bal: Rs. 24,580.40. If not done by you, call 1800111109.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "English"
+  },
+  {
+    "id": "safe_en_002",
+    "text": "482910 is your OTP for HDFC Bank NetBanking login. Valid for 5 minutes. Do NOT share this OTP with anyone including bank officials.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "English"
+  },
+  {
+    "id": "safe_en_003",
+    "text": "Your ICICI Bank A/c XX8812 has been credited with Rs. 45,000.00 on 14-12-26 by NEFT salary transfer. Available Balance is Rs. 68,210.00.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "English"
+  },
+  {
+    "id": "safe_en_004",
+    "text": "Thank you for paying your TNEB Electricity Bill of Rs. 1,420.00 for Consumer No. 04231008912. Receipt No: TN202612148912. No further action required.",
+    "label": "safe",
+    "category": "Legitimate Utility / Payment",
+    "language": "English"
+  },
+  {
+    "id": "safe_en_005",
+    "text": "Indian Bank: Never share your OTP, ATM PIN, CVV or NetBanking password with anyone. Bank representatives never ask for confidential details over phone or SMS.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "English"
+  },
+  {
+    "id": "safe_en_006",
+    "text": "Reminder: Your Axis Bank Personal Loan EMI of Rs. 8,500 is scheduled for auto-debit on 18-12-2026. Please maintain sufficient balance in A/c XX1029.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "English"
+  },
+  {
+    "id": "safe_en_007",
+    "text": "Paid Rs. 340.00 to Saravana Bhavan via UPI Ref 434998765432 from A/c XX7710. Check transaction history inside your official banking app.",
+    "label": "safe",
+    "category": "Legitimate Utility / Payment",
+    "language": "English"
+  },
+  {
+    "id": "safe_en_008",
+    "text": "Your Jio prepaid recharge of Rs. 299 is successful! Enjoy unlimited calls and 1.5GB/day for 28 days. View plan details in the MyJio app.",
+    "label": "safe",
+    "category": "Legitimate General / Telecom",
+    "language": "English"
+  },
+  {
+    "id": "safe_en_009",
+    "text": "IRCTC Ticket Booked: PNR 4829103456, Train 12635 Vaigai Exp, 16-12-26 Chennai Egmore to Madurai Jn. Coach B2 Seat 34 Confirmed.",
+    "label": "safe",
+    "category": "Legitimate General / Telecom",
+    "language": "English"
+  },
+  {
+    "id": "safe_en_010",
+    "text": "Canara Bank: Your KYC documents have been verified and updated successfully at Anna Nagar branch. Thank you for banking with us.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "English"
+  },
+  {
+    "id": "safe_en_011",
+    "text": "Your HDFC Credit Card XX5521 statement for Dec 2026 is generated. Total Amount Due: Rs. 6,410.00. Min Due: Rs. 320.00. Due Date: 02-01-2027.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "English"
+  },
+  {
+    "id": "safe_en_012",
+    "text": "739104 is your Aadhaar verification OTP from UIDAI. Do not share this code with anyone for your security.",
+    "label": "safe",
+    "category": "Legitimate Utility / Payment",
+    "language": "English"
+  },
+  {
+    "id": "safe_en_013",
+    "text": "Your monthly broadband bill of Rs. 942.00 for ACT Fibernet has been paid successfully. Invoice will be sent to your registered email.",
+    "label": "safe",
+    "category": "Legitimate Utility / Payment",
+    "language": "English"
+  },
+  {
+    "id": "safe_en_014",
+    "text": "Kotak Bank: Rs. 1,500.00 withdrawn from ATM at T.Nagar Chennai on 14-12-26. Available Balance: Rs. 19,840.00.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "English"
+  },
+  {
+    "id": "safe_en_015",
+    "text": "Apollo Pharmacy: Your order #AP88210 of Rs. 620 is out for delivery today. Pay on delivery or via your verified app.",
+    "label": "safe",
+    "category": "Legitimate General / Telecom",
+    "language": "English"
+  },
+  {
+    "id": "safe_ta_001",
+    "text": "அன்புள்ள வாடிக்கையாளரே, உங்கள் SBI கணக்கு XX4321-ல் இருந்து ரூ.1,500.00 UPI மூலம் கழிக்கப்பட்டுள்ளது. இருப்புத் தொகை: ரூ.22,400.00.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tamil"
+  },
+  {
+    "id": "safe_ta_002",
+    "text": "உங்கள் வங்கி பரிவர்த்தனைக்கான OTP எண்: 619284. இது 5 நிமிடங்களுக்கு மட்டுமே செல்லுபடியாகும். தயவுசெய்து இந்த OTP எண்ணை யாருடனும் பகிர வேண்டாம்.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tamil"
+  },
+  {
+    "id": "safe_ta_003",
+    "text": "உங்கள் இந்தியன் வங்கி கணக்கில் ரூ.32,000.00 சம்பளம் வரவு வைக்கப்பட்டுள்ளது. தற்போதைய இருப்பு: ரூ.48,750.00.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tamil"
+  },
+  {
+    "id": "safe_ta_004",
+    "text": "TNEB மின்சார வாரியம்: டிசம்பர் மாத மின் கட்டணம் ரூ.980.00 வெற்றிகரமாக செலுத்தப்பட்டது. ரசீது எண்: TN202699123. நன்றி.",
+    "label": "safe",
+    "category": "Legitimate Utility / Payment",
+    "language": "Tamil"
+  },
+  {
+    "id": "safe_ta_005",
+    "text": "வங்கி எச்சரிக்கை: வங்கி அதிகாரிகள் ஒருபோதும் உங்கள் OTP, ATM பின் எண் அல்லது CVV எண்ணை போனில் கேட்க மாட்டார்கள். யாருக்கும் பகிர வேண்டாம்.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tamil"
+  },
+  {
+    "id": "safe_ta_006",
+    "text": "உங்கள் ஏர்டெல் ரூ.299 ரீசார்ஜ் வெற்றிகரமாக முடிந்தது. 28 நாட்களுக்கு தினமும் 1.5GB டேட்டா மற்றும் அன்லிமிடெட் அழைப்புகள் பெறலாம்.",
+    "label": "safe",
+    "category": "Legitimate General / Telecom",
+    "language": "Tamil"
+  },
+  {
+    "id": "safe_ta_007",
+    "text": "உங்கள் வீட்டுக் கடன் EMI ரூ.14,200.00 வரும் 20-12-2026 அன்று கணக்கில் இருந்து தானாக கழிக்கப்படும். போதுமான இருப்பு வைத்திருக்கவும்.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tamil"
+  },
+  {
+    "id": "safe_ta_008",
+    "text": "சென்னை கிளையில் உங்கள் KYC ஆவணங்கள் வெற்றிகரமாக சரிபார்க்கப்பட்டு புதுப்பிக்கப்பட்டன. கனரா வங்கியுடன் இணைந்ததற்கு நன்றி.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tamil"
+  },
+  {
+    "id": "safe_ta_009",
+    "text": "உங்கள் சமையல் எரிவாயு சிலிண்டர் முன்பதிவு எண் 442190 உறுதி செய்யப்பட்டது. இரண்டு நாட்களில் டெலிவரி செய்யப்படும்.",
+    "label": "safe",
+    "category": "Legitimate Utility / Payment",
+    "language": "Tamil"
+  },
+  {
+    "id": "safe_ta_010",
+    "text": "ரயில் டிக்கெட் முன்பதிவு: PNR 4109283746, பாண்டியன் எக்ஸ்பிரஸ் 17-12-26 சென்னை எழும்பூர் முதல் மதுரை வரை S4 பெட்டி 21 உறுதி செய்யப்பட்டது.",
+    "label": "safe",
+    "category": "Legitimate General / Telecom",
+    "language": "Tamil"
+  },
+  {
+    "id": "safe_ta_011",
+    "text": "அண்ணா நகர் கூட்டுறவு வங்கி: உங்கள் நிலையான வைப்புத்தொகை (FD) ரூ.50,000 இன்று புதுப்பிக்கப்பட்டது. வட்டி விகிதம் 7.1%.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tamil"
+  },
+  {
+    "id": "safe_ta_012",
+    "text": "டிஎன்எஸ்பிசி (TNPSC) தேர்வு அனுமதிச் சீட்டு உங்கள் அதிகாரப்பூர்வ உள்நுழைவு கணக்கில் பதிவிறக்கம் செய்ய தயாராக உள்ளது.",
+    "label": "safe",
+    "category": "Legitimate General / Telecom",
+    "language": "Tamil"
+  },
+  {
+    "id": "safe_ta_013",
+    "text": "உங்கள் HDFC கணக்கில் ரூ.750.00 அண்ணாச்சி கடைக்கு UPI மூலம் செலுத்தப்பட்டது. இது நீங்கள் செய்யாதது என்றால் 18002026161 அழைக்கவும்.",
+    "label": "safe",
+    "category": "Legitimate Utility / Payment",
+    "language": "Tamil"
+  },
+  {
+    "id": "safe_ta_014",
+    "text": "இன்று மாலை 5 மணிக்கு வங்கி கிளையில் உங்கள் பாஸ்புக் புதுப்பிப்பு மற்றும் காசோலை புத்தகம் தயாராக உள்ளது. நேரில் வந்து பெற்றுக்கொள்ளவும்.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tamil"
+  },
+  {
+    "id": "safe_ta_015",
+    "text": "சிறுசேமிப்பு திட்டத்தின் கீழ் இந்த மாதத் தவணை ரூ.2,000.00 வெற்றிகரமாக வரவு வைக்கப்பட்டது. மொத்த இருப்பு: ரூ.24,000.00.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tamil"
+  },
+  {
+    "id": "safe_tg_001",
+    "text": "Unga SBI account XX4321 la irunthu Rs. 500.00 UPI moolama debit aagiruku. Balance Rs. 18,900.00. Neenga anuppala na official toll free 1800111109 ku call pannunga.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tanglish"
+  },
+  {
+    "id": "safe_tg_002",
+    "text": "384920 than unga login OTP. Itha yaar kittayum share pannathinga, bank staff kooda OTP kekka maattanga.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tanglish"
+  },
+  {
+    "id": "safe_tg_003",
+    "text": "TNEB: Intha maasam EB bill Rs. 1,150.00 pay pannathuku nandri. Receipt official TNEB app la iruku, vera ethuvum panna thevai illa.",
+    "label": "safe",
+    "category": "Legitimate Utility / Payment",
+    "language": "Tanglish"
+  },
+  {
+    "id": "safe_tg_004",
+    "text": "Machan naan anuppina Rs. 800 GPay la vandhucha check pannu, dinner bill share panniten.",
+    "label": "safe",
+    "category": "Legitimate Utility / Payment",
+    "language": "Tanglish"
+  },
+  {
+    "id": "safe_tg_005",
+    "text": "Unga salary Rs. 38,000.00 Indian Bank account la credit aayiduchu. Current balance Rs. 42,100.00.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tanglish"
+  },
+  {
+    "id": "safe_tg_006",
+    "text": "Naalaiku kaalaila 10 mani ku bank branch ku vanthu unga new passbook matrum cheque book vaangikonga.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tanglish"
+  },
+  {
+    "id": "safe_tg_007",
+    "text": "Unga Jio Rs. 299 recharge mudinjiduchu. Daily 1.5GB data 28 days ku kidaikum. Nandri.",
+    "label": "safe",
+    "category": "Legitimate General / Telecom",
+    "language": "Tanglish"
+  },
+  {
+    "id": "safe_tg_008",
+    "text": "EMI reminder: Intha maasam bike loan Rs. 4,200.00 20th date auto debit aagum, account la balance vachukonga.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tanglish"
+  },
+  {
+    "id": "safe_tg_009",
+    "text": "Branch la unga KYC documents verify panni update panniyachu. Thank you for visiting Canara Bank Adyar.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tanglish"
+  },
+  {
+    "id": "safe_tg_010",
+    "text": "Gas cylinder booking confirm aayiduchu, naalaiku afternoon delivery varum. Cash on delivery Rs. 860 ready ah vainga.",
+    "label": "safe",
+    "category": "Legitimate Utility / Payment",
+    "language": "Tanglish"
+  },
+  {
+    "id": "safe_tg_011",
+    "text": "Unga credit card bill Rs. 5,200.00 generate aagiruku, due date Jan 5. Official HDFC app vazhiya pay pannunga.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tanglish"
+  },
+  {
+    "id": "safe_tg_012",
+    "text": "Medical shop la Rs. 450 UPI payment successful aayiduchu. Receipt SMS la vandhuruku.",
+    "label": "safe",
+    "category": "Legitimate Utility / Payment",
+    "language": "Tanglish"
+  },
+  {
+    "id": "safe_tg_013",
+    "text": "Office bus timing change: naalaiku morning 7:45 AM ku Velachery bus stop la irunga.",
+    "label": "safe",
+    "category": "Legitimate General / Telecom",
+    "language": "Tanglish"
+  },
+  {
+    "id": "safe_tg_014",
+    "text": "ATM la Rs. 2,000 eduthathu debit aagiruku. Unga bank balance Rs. 15,300.00. Unknown links click pannathinga.",
+    "label": "safe",
+    "category": "Legitimate Bank Alert",
+    "language": "Tanglish"
+  },
+  {
+    "id": "safe_tg_015",
+    "text": "Train ticket confirm aayiduchu Chennai to Coimbatore, S2 coach seat 45. Safe journey!",
+    "label": "safe",
+    "category": "Legitimate General / Telecom",
+    "language": "Tanglish"
+  }
+]

@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Inter", "Noto Sans Tamil", system-ui, sans-serif;
+    background-color: #070b14;
+    color: #f1f5f9;
+  }
+}
+
+.cyber-grid-bg {
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(34, 211, 238, 0.08), transparent 38%),
+    radial-gradient(circle at 82% 8%, rgba(244, 63, 94, 0.07), transparent 36%),
+    linear-gradient(to right, rgba(30, 41, 59, 0.28) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 41, 59, 0.28) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+}
+
+.tamil-text {
+  font-family: "Noto Sans Tamil", "Inter", system-ui, sans-serif;
+  line-height: 1.75;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b1120;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}

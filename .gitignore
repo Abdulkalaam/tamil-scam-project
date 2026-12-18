@@ -1,0 +1,21 @@
+# Python / Backend
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/.env
+backend/data/*.db
+backend/data/faiss_index/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.local
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
